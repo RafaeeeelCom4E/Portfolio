@@ -1,0 +1,358 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Menu */
+.menu {
+    background: #000;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.links a:hover {
+    color: #ccc;
+}
+
+/* Inicio */
+.inicio {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: #000;
+    color: #fff;
+    padding: 20px;
+}
+
+.inicio h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+.inicio p {
+    font-size: 16px;
+    color: #999;
+}
+
+/* Botao */
+.botao {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.botao:hover {
+    background: #ddd;
+}
+
+/* Secoes */
+.secao {
+    padding: 80px 30px;
+}
+
+.secao h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    color: #000;
+}
+
+.fundo-escuro {
+    background: #111;
+}
+
+.fundo-escuro h2 {
+    color: #fff;
+}
+
+/* Sobre */
+.conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.conteudo p {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Habilidades - Caixas */
+.habilidades-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.caixa-habilidade {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    width: 450px;
+}
+
+.caixa-habilidade h3 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #333;
+}
+
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag-skill {
+    background: #333;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.tag-skill small {
+    background: #000;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    color: #ccc;
+}
+
+/* Projetos */
+.projetos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.projeto {
+    background: #f5f5f5;
+    padding: 25px;
+    border-radius: 10px;
+    width: 320px;
+    border-left: 4px solid #000;
+}
+
+.ano {
+    background: #000;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.projeto h3 {
+    color: #000;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.area {
+    color: #555;
+    font-weight: bold;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.projeto ul {
+    margin-left: 20px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.projeto li {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.tag {
+    background: #000;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+/* Cursos */
+.cursos-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.curso {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    padding: 25px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+.curso h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.curso p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* Formacao */
+.formacao-item {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: center;
+    background: #f5f5f5;
+    padding: 40px;
+    border-radius: 10px;
+    border-top: 4px solid #000;
+}
+
+.formacao-item h3 {
+    color: #000;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.formacao-item p {
+    color: #555;
+    margin-bottom: 5px;
+}
+
+/* Contato */
+.contato-info {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contato-info p {
+    color: #ccc;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.links-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.link-social {
+    background: #fff;
+    color: #000;
+    padding: 15px 40px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.link-social:hover {
+    background: #ddd;
+}
+
+/* Rodape */
+footer {
+    background: #000;
+    color: #888;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+    .links {
+        display: none;
+    }
+    
+    .inicio h1 {
+        font-size: 28px;
+    }
+    
+    .caixa-habilidade {
+        width: 100%;
+    }
+    
+    .projeto {
+        width: 100%;
+    }
+    
+    .curso {
+        width: 100%;
+    }
+    
+    .links-sociais {
+        flex-direction: column;
+        align-items: center;
+    }
+}
