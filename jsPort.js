@@ -1,4 +1,4 @@
-// scroll suave
+// scroll suavee
 var links = document.querySelectorAll('.links a');
 
 for (var i = 0; i < links.length; i++) {
