@@ -1,4 +1,5 @@
 // scroll suavee
+
 document.querySelectorAll('.links a').forEach(link => {
     link.addEventListener('click', function(e) {
         e.preventDefault();
