@@ -22,6 +22,22 @@ body {
     top: 0;
     left: 0;
     right: 0;
+    border-bottom: 3px solid #938e8e;
+}
+
+.foto-perfil {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%; 
+    object-fit: cover; 
+    margin: 15px 0;
+    border: 4px solid #2d2b2b; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.foto-perfil:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
 }
 
 .logo {
@@ -355,4 +371,33 @@ footer {
         flex-direction: column;
         align-items: center;
     }
+}
+
+.links-sociais {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.link-social {
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    color: #000000;
+    background: linear-gradient(135deg, #383939, #a8abab);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* hover */
+.link-social:hover {
+    transform: translateY(-4px) scale(1.05);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+}
+
+/* click */
+.link-social:active {
+    transform: scale(0.95);
 }
